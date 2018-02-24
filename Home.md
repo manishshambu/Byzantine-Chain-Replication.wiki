@@ -27,5 +27,8 @@ State machine replication involves costly operations in maintaining state. Makin
 BChain-3 and BChain-5 protocols require 3f +1 and 5f+1 replicas. Respectively to tolerate f fault tolerant machines. BChain uses chain replication while faulty replicas are diagnosed and eventually reconfigured. ByzID used intrusion detection methods to build a Byzantine failure detector. Faulty replicas are detected immediately and performance attack can be perfectly handled. 
 Byzantine chain replication employs a centralized trusted computing base to tolerate Byzantine failures. 
 
+## 3. Design Architecture
+
+
 
 
