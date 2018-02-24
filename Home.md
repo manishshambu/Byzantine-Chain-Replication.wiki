@@ -1,9 +1,9 @@
 # Byzantine Chain Replication 
 
 Manish Shambu, Amith Gopal
-Department of Computer Science
-University of Colorado
-Boulder, Colorado, USA - 80302
+Department of Computer Science,
+University of Colorado,
+Boulder, Colorado, USA - 80302,
 mash3503@colorado.edu,
 amith.gopal@colorado.edu.
 
