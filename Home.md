@@ -1,4 +1,4 @@
-# Byzantine Chain Replication 
+# Building Reliable and Practical Byzantine Chain Replication Protocols
 
 Manish Shambu, Amith Gopal
 Department of Computer Science,
