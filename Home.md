@@ -31,7 +31,7 @@ BChain-3 and BChain-5 protocols require 3f +1 and 5f+1 replicas. Respectively to
 Byzantine chain replication employs a centralized trusted computing base to tolerate Byzantine failures. 
 
 ## 3. Design Architecture
-
+![](https://github.com/manishshambu/Byzantine-Chain-Replication/blob/master/Support%20Process%20-%20Support%20Process.png)
 
 
 
