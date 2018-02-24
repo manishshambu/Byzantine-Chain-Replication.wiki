@@ -1,6 +1,6 @@
 # Building Reliable and Practical Byzantine Chain Replication Protocols
 
-Manish Shambu, Amith Gopal
+Manish Shambu and Amith Gopal,
 Department of Computer Science,
 University of Colorado,
 Boulder, Colorado, USA - 80302,
